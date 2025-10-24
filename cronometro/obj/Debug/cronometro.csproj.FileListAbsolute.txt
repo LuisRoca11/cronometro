@@ -1,0 +1,11 @@
+C:\Users\luis1\source\repos\cronometro\cronometro\bin\Debug\cronometro.exe.config
+C:\Users\luis1\source\repos\cronometro\cronometro\bin\Debug\cronometro.exe
+C:\Users\luis1\source\repos\cronometro\cronometro\bin\Debug\cronometro.pdb
+C:\Users\luis1\source\repos\cronometro\cronometro\obj\Debug\cronometro.csproj.AssemblyReference.cache
+C:\Users\luis1\source\repos\cronometro\cronometro\obj\Debug\cronometro.Form1.resources
+C:\Users\luis1\source\repos\cronometro\cronometro\obj\Debug\cronometro.Properties.Resources.resources
+C:\Users\luis1\source\repos\cronometro\cronometro\obj\Debug\cronometro.csproj.GenerateResource.cache
+C:\Users\luis1\source\repos\cronometro\cronometro\obj\Debug\cronometro.csproj.CoreCompileInputs.cache
+C:\Users\luis1\source\repos\cronometro\cronometro\obj\Debug\cronometro.exe
+C:\Users\luis1\source\repos\cronometro\cronometro\obj\Debug\cronometro.pdb
+C:\Users\luis1\source\repos\cronometro\cronometro\obj\Debug\cronometro.exe.config
